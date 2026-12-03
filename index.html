@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felzow47 Labs LLC - Studio logiciel et 3D français</title>
+<meta name="description" content="Felzow47 Labs LLC, le studio français de Felzow47 : applications mobiles et web (Yibify), logiciels natifs en Rust (ModelCraft, MailCraft) et création 3D sous Blender.">
+<meta property="og:title" content="Felzow47 Labs LLC">
+<meta property="og:description" content="Applications mobiles, logiciels natifs Rust et création 3D. / Mobile apps, native Rust software and 3D work.">
+<meta property="og:image" content="assets/img/blender-gamingroom.jpg">
+<link rel="icon" href="assets/img/avatar.png">
+<link rel="preload" href="assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+// shortcut: language picked from localStorage or browser; no URL param, add ?lang= if sharing per-language links matters
+document.documentElement.dataset.lang = localStorage.getItem('lang') || (navigator.language.startsWith('fr') ? 'fr' : 'en');
+document.documentElement.lang = document.documentElement.dataset.lang;
+</script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/img/avatar.png" alt="">Felzow47 Labs <small>LLC</small></a>
+  <a href="#phares"><span lang="fr">Projets phares</span><span lang="en">Highlights</span></a>
+  <a href="#idf">IDF Map</a>
+  <a href="#projets"><span lang="fr">Tous les projets</span><span lang="en">All projects</span></a>
+  <a href="#stack">Stack</a>
+  <a href="#3d">3D</a>
+  <a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Journey</span></a>
+  <a href="https://github.com/Felzow47">GitHub ↗</a>
+  <a href="https://www.instagram.com/felzow47/">Instagram ↗</a>
+  <div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="kicker">FELZOW47 LABS LLC <i>·</i> SOFTWARE &amp; 3D STUDIO</p>
+    <p class="hello"><img src="assets/img/avatar.png" alt=""><span lang="fr">Salut, moi c'est Felzow47, créateur de Felzow47 Labs LLC</span><span lang="en">Hi, I'm Felzow47, creator of Felzow47 Labs LLC</span></p>
+    <h1><span lang="fr">Applications mobiles, logiciels natifs Rust et création 3D</span><span lang="en">Mobile apps, native Rust software and 3D work</span></h1>
+    <p class="lead" lang="fr">Studio français, Felzow47 Labs développe Yibify, les statistiques YouTube Music sur le web, Android et Windows, et des logiciels natifs en Rust comme ModelCraft et MailCraft. Il modélise aussi en 3D sous Blender, notamment pour la map Île-de-France d'Euro Truck Simulator 2.</p>
+    <p class="lead" lang="en">A French studio, Felzow47 Labs builds Yibify, YouTube Music statistics on the web, Android and Windows, and native Rust software such as ModelCraft and MailCraft. It also does 3D modelling in Blender, notably for the Île-de-France map for Euro Truck Simulator 2.</p>
+    <div class="btns">
+      <a class="btn p" href="#phares"><span lang="fr">Explorer les projets</span><span lang="en">Explore the projects</span></a>
+      <a class="btn" href="https://github.com/Felzow47">GitHub ↗</a>
+    </div>
+    <div class="metrics">
+      <div><b>1,3 M+</b><small lang="fr">écoutes suivies sur Yibify</small><small lang="en">listens tracked on Yibify</small></div>
+      <div><b>661</b><small lang="fr">comptes Yibify actifs</small><small lang="en">active Yibify accounts</small></div>
+      <div><b>44</b><small lang="fr">dépôts GitHub</small><small lang="en">GitHub repos</small></div>
+    </div>
+    <p class="note" lang="fr">Chiffres Yibify au 3 décembre 2026</p><p class="note" lang="en">Yibify figures as of December 3, 2026</p>
+  </div>
+  <div class="bento">
+    <a class="tile" href="#yibify"><img src="assets/img/yibify-square.svg" alt="Yibify: web, Windows scrobbler and Android app"><span>yibify.app <small lang="fr">Stats YouTube Music</small><small lang="en">YouTube Music stats</small></span></a>
+    <a class="tile" href="#modelcraft"><img src="assets/img/modelcraft-solidworks.jpg" alt="ModelCraft showing a SolidWorks assembly"><span>ModelCraft <small>v0.4.31</small></span></a>
+    <a class="tile" href="#idf"><img src="assets/img/idf-papillon.jpg" alt="Les Marceaux butterfly sign 3D render"><span>IDF Map <small>ETS2</small></span></a>
+  </div>
+</div></header>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section id="phares"><div class="wrap">
+  <h2><span lang="fr">Projets phares</span><span lang="en">Highlights</span></h2>
+  <p class="sub" lang="fr">Ce sur quoi je passe le plus de temps en ce moment.</p><p class="sub" lang="en">What I spend most of my time on right now.</p>
+
+  <article class="feat" id="yibify">
+    <div class="media two">
+      <img class="wide" src="assets/img/yibify-og.jpg" alt="Yibify" loading="lazy">
+      <img src="assets/img/yibify-home.jpg" alt="Yibify Android home" loading="lazy">
+      <img src="assets/img/yibify-charts.jpg" alt="Yibify charts" loading="lazy">
+    </div>
+    <div>
+      <h3>Yibify</h3>
+      <div class="meta"><span class="st on"><span lang="fr">En ligne</span><span lang="en">Live</span></span><span class="st wip"><span lang="fr">Dév. actif</span><span lang="en">Active dev</span></span></div>
+      <p class="tagline" lang="fr">Les statistiques YouTube Music, comme stats.fm le fait pour Spotify.</p>
+      <p class="tagline" lang="en">YouTube Music statistics, the way stats.fm does it for Spotify.</p>
+      <ul lang="fr">
+        <li><b>1,3 million d'écoutes</b> suivies, 661 comptes actifs, 268 scrobblers installés</li>
+        <li>Dashboard, historique, heatmap, tops, streaks et <b>Yibify Wrapped</b></li>
+        <li>Import Google Takeout ou via l'extension navigateur pour tout récupérer, pochettes enrichies (Deezer, YouTube, MusicBrainz)</li>
+        <li>Scrobbler Windows (Electron) et app Android (Kotlin)</li>
+      </ul>
+      <ul lang="en">
+        <li><b>1.3 million listens</b> tracked, 661 active accounts, 268 scrobblers installed</li>
+        <li>Dashboard, history, heatmap, tops, streaks and <b>Yibify Wrapped</b></li>
+        <li>Google Takeout import or the browser extension to grab everything, enriched artwork (Deezer, YouTube, MusicBrainz)</li>
+        <li>Windows scrobbler (Electron) and Android app (Kotlin)</li>
+      </ul>
+      <div class="tags"><span class="tag">Next.js 14</span><span class="tag">Node / Express</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Electron</span><span class="tag">Kotlin / Compose</span></div>
+      <div class="links" style="margin-top:16px"><a href="https://yibify.app">yibify.app ↗</a></div>
+    </div>
+  </article>
+
+  <article class="feat" id="modelcraft">
+    <div class="media two">
+      <img src="assets/img/modelcraft-solidworks.jpg" alt="ModelCraft SolidWorks assembly" loading="lazy">
+      <img src="assets/img/modelcraft-ifc.jpg" alt="ModelCraft IFC building" loading="lazy">
+      <img src="assets/img/modelcraft-revit.jpg" alt="ModelCraft Revit 3D view" loading="lazy">
+      <img src="assets/img/modelcraft-measure.jpg" alt="ModelCraft measurements" loading="lazy">
+    </div>
+    <div>
+      <h3>ModelCraft</h3>
+      <div class="meta"><span class="st on">v0.4.31</span><span class="st on">Public</span><span class="ver">10 ★ GitHub</span></div>
+      <p class="tagline" lang="fr">« The ultimate 3D viewer » : un visualiseur natif, léger et instantané.</p>
+      <p class="tagline" lang="en">"The ultimate 3D viewer": native, lightweight and instant.</p>
+      <ul lang="fr">
+        <li>Ouvre <b>SolidWorks</b> (.SLDPRT / .SLDASM), STEP, IGES, IFC, <b>Revit</b> (.rvt / .rfa), FBX, glTF, 3MF, STL, OBJ, USD, 3DXML, eDrawings…</li>
+        <li>Un seul .exe, hors ligne, sans licence, ni SolidWorks ni Revit requis</li>
+        <li>Mesures, feuilles et plans Revit, masquage par vue</li>
+        <li>Parité vérifiée contre des exports PDF de Revit 2025</li>
+        <li>Release automatique (installeur + portable) par GitHub Actions</li>
+      </ul>
+      <ul lang="en">
+        <li>Opens <b>SolidWorks</b> (.SLDPRT / .SLDASM), STEP, IGES, IFC, <b>Revit</b> (.rvt / .rfa), FBX, glTF, 3MF, STL, OBJ, USD, 3DXML, eDrawings…</li>
+        <li>One .exe, offline, no licence, no SolidWorks or Revit needed</li>
+        <li>Measurements, Revit sheets and plans, per-view hiding</li>
+        <li>Parity checked against Revit 2025 PDF exports</li>
+        <li>Automatic releases (installer + portable) via GitHub Actions</li>
+      </ul>
+      <div class="tags"><span class="tag">Rust</span><span class="tag">wgpu</span><span class="tag">egui</span><span class="tag">OpenCascade</span><span class="tag">web-ifc</span><span class="tag">GitHub Actions</span></div>
+      <div class="links" style="margin-top:16px"><a href="https://github.com/Felzow47/ModelCraft">GitHub ↗</a><a href="https://github.com/Felzow47/ModelCraft/releases/latest"><span lang="fr">Télécharger</span><span lang="en">Download</span> ↗</a></div>
+    </div>
+  </article>
+
+  <article class="feat">
+    <div class="media">
+      <img src="assets/img/discord-vr.jpg" alt="Discord VR Overlay" loading="lazy">
+      <img src="assets/img/discord-vr-panel.jpg" alt="Discord VR Overlay voice panel" style="max-height:340px;object-fit:contain;background:#1b1d22" loading="lazy">
+    </div>
+    <div>
+      <h3>Discord VR Overlay</h3>
+      <div class="meta"><span class="st wip"><span lang="fr">En cours</span><span lang="en">In progress</span></span><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span></div>
+      <p class="tagline" lang="fr">Discuter, répondre et regarder des streams sans retirer son casque.</p>
+      <p class="tagline" lang="en">Chat, reply and watch streams without taking your headset off.</p>
+      <ul lang="fr">
+        <li>Panneau attaché à la manette SteamVR, pilotage au laser</li>
+        <li>Vocal, volume par participant, soundboard, bascule micro et sortie vers le casque</li>
+        <li>Salons texte, MP, mentions, non-lus et indicateurs de saisie</li>
+        <li>Streams et partage d'écran, thèmes copiés depuis Discord</li>
+      </ul>
+      <ul lang="en">
+        <li>Panel attached to a SteamVR controller, driven with the laser</li>
+        <li>Voice, per-user volume, soundboard, mic and output switch to the headset</li>
+        <li>Text channels, DMs, mentions, unread and typing indicators</li>
+        <li>Streams and screen sharing, themes copied from Discord</li>
+      </ul>
+      <div class="tags"><span class="tag">Electron</span><span class="tag">Node.js</span><span class="tag">OpenVR / SteamVR</span><span class="tag">JavaScript</span></div>
+    </div>
+  </article>
+
+  <article class="feat">
+    <div class="media">
+      <img src="assets/icons/mailcraft.svg" alt="MailCraft" style="max-height:260px;object-fit:contain;background:var(--surface);padding:40px" loading="lazy">
+    </div>
+    <div>
+      <h3>MailCraft</h3>
+      <div class="meta"><span class="st on">v0.2.2</span><span class="st on">Public</span></div>
+      <p class="tagline" lang="fr">Visionneuse native de fichiers Outlook <b>.msg</b>, sans Outlook.</p>
+      <p class="tagline" lang="en">Native viewer for Outlook <b>.msg</b> files, no Outlook required.</p>
+      <ul lang="fr">
+        <li>Affiche le mail comme un vrai client : avatar, destinataires, HTML d'origine et images inline</li>
+        <li>Pièces jointes, hors ligne, interface FR / EN</li>
+        <li>Installeur (visionneuse .msg par défaut) ou exe portable</li>
+      </ul>
+      <ul lang="en">
+        <li>Shows the mail like a real client: avatar, recipients, original HTML and inline images</li>
+        <li>Attachments, offline, FR / EN interface</li>
+        <li>Installer (default .msg viewer) or portable exe</li>
+      </ul>
+      <div class="tags"><span class="tag">Rust</span><span class="tag">egui</span><span class="tag">WebView2</span><span class="tag">Inno Setup</span></div>
+      <div class="links" style="margin-top:16px"><a href="https://github.com/Felzow47/MailCraft">GitHub ↗</a><a href="https://github.com/Felzow47/MailCraft/releases/latest"><span lang="fr">Télécharger</span><span lang="en">Download</span> ↗</a></div>
+    </div>
+  </article>
+
+  <article class="feat">
+    <div class="media">
+      <div class="crates">
+        <div><b>scs-fs</b> · HashFS v1/v2, mods, game → DLC → mods</div>
+        <div><b>scs-sii</b> · SII / BSII, ScsC, 3nK, JSON</div>
+        <div><b>scs-model</b> · .pmd / .pmg, .mat</div>
+        <div><b>gdeflate</b> · DirectStorage, pure Rust</div>
+        <div><b>scs-texture</b> · packed → DDS</div>
+        <div><b>scs-vehicle</b> · <span lang="fr">assemblage d'un camion</span><span lang="en">full truck assembly</span></div>
+        <div class="wip"><b><span lang="fr">Jalon 2</span><span lang="en">Milestone 2</span></b> · <span lang="fr">affichage 3D</span><span lang="en">3D rendering</span></div>
+      </div>
+    </div>
+    <div>
+      <h3>OpenTruck</h3>
+      <div class="meta"><span class="st wip"><span lang="fr">Jalon 2</span><span lang="en">Milestone 2</span></span><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span></div>
+      <p class="tagline" lang="fr">Moteur open source capable de faire tourner les données d'Euro Truck Simulator 2, inspiré d'OpenOMSI.</p>
+      <p class="tagline" lang="en">Open source engine that runs Euro Truck Simulator 2 data, inspired by OpenOMSI.</p>
+      <ul lang="fr">
+        <li>Aucun asset du jeu inclus : le joueur fournit son installation</li>
+        <li>Développement « clean-room » : spécifications d'abord, puis Rust</li>
+        <li>Architecture en crates indépendantes, réutilisables pour l'outillage</li>
+      </ul>
+      <ul lang="en">
+        <li>No game assets included: players bring their own install</li>
+        <li>Clean-room development: specs first, then Rust</li>
+        <li>Independent crates, reusable for tooling</li>
+      </ul>
+      <div class="tags"><span class="tag">Rust</span><span class="tag"><span lang="fr">Formats binaires</span><span lang="en">Binary formats</span></span><span class="tag"><span lang="fr">Rétro-ingénierie</span><span lang="en">Reverse engineering</span></span><span class="tag">3D</span></div>
+    </div>
+  </article>
+</div></section>
+
+<!-- ============ IDF MAP ============ -->
+<section id="idf"><div class="wrap">
+  <h2><img src="assets/icons/idf_logo.png" alt="">Île-de-France Map</h2>
+  <p class="sub" lang="fr">Une map Euro Truck Simulator 2 qui recrée la région parisienne à l'échelle 1:1. J'y suis <b>Développeur</b>, <b>Modérateur</b> et <b>Animateur</b> depuis 4 ans, et je gère toute l'infrastructure serveur. <a href="https://idf-map.fr/credits?profil=491692233498689536">Voir mon profil de crédits ↗</a></p>
+  <p class="sub" lang="en">A Euro Truck Simulator 2 map that recreates the Paris region at 1:1 scale. I've been <b>Developer</b>, <b>Moderator</b> and <b>Community host</b> there for 4 years, and I run the whole server infrastructure. <a href="https://idf-map.fr/credits?profil=491692233498689536">See my credits profile ↗</a></p>
+
+  <h4><span lang="fr">Contributions créditées</span><span lang="en">Credited work</span></h4>
+  <div class="grid">
+    <article class="card">
+      <img class="shot" src="assets/img/idf-serveur-convoi.jpg" alt="Convoy server" loading="lazy">
+      <h3><span lang="fr">Hébergement serveur convoi</span><span lang="en">Convoy server hosting</span></h3>
+      <p lang="fr">Le serveur dédié ETS2 des convois de la communauté, hébergé et administré par mes soins.</p>
+      <p lang="en">The community's dedicated ETS2 convoy server, hosted and run by me.</p>
+    </article>
+    <article class="card">
+      <img class="shot" src="assets/img/idf-installateur.jpg" alt="IDF Map installer" loading="lazy">
+      <h3><span lang="fr">Installateur automatique</span><span lang="en">Automatic installer</span></h3>
+      <p lang="fr">Launcher Windows (Python, CustomTkinter) : détection d'ETS2, contrôle des DLC, téléchargement de la map et du profil, mises à jour, 12 langues.</p>
+      <p lang="en">Windows launcher (Python, CustomTkinter): detects ETS2, checks DLCs, downloads the map and profile, handles updates, 12 languages.</p>
+    </article>
+    <article class="card">
+      <img class="shot" src="assets/img/idf-radars.jpg" alt="French speed cameras 3D model" loading="lazy">
+      <h3><span lang="fr">Modèle 3D : radars français</span><span lang="en">3D model: French speed cameras</span></h3>
+      <p lang="fr">Modélisation et intégration des radars routiers français dans la map.</p>
+      <p lang="en">Modelled and integrated French speed cameras into the map.</p>
+    </article>
+    <article class="card">
+      <img class="shot" src="assets/img/idf-peage-disney.jpg" alt="Disneyland Paris parking toll 3D model" loading="lazy">
+      <h3><span lang="fr">Modèle 3D : péage du parking de Disneyland Paris</span><span lang="en">3D model: Disneyland Paris parking toll</span></h3>
+      <p lang="fr">Reproduction du péage d'entrée du parking.</p>
+      <p lang="en">Recreated the parking entrance toll booths.</p>
+    </article>
+  </div>
+
+  <h4><span lang="fr">Outils et 3D pour la map</span><span lang="en">Tools and 3D for the map</span></h4>
+  <div class="grid">
+    <article class="card">
+      <img class="shot" src="assets/img/idf-papillon.jpg" alt="Les Marceaux butterfly sign 3D render" loading="lazy">
+      <h3><span lang="fr">Papillon des Marceaux</span><span lang="en">Les Marceaux butterfly</span> <span class="yr">2026</span></h3>
+      <p lang="fr">L'enseigne du quartier des Marceaux, avec son papillon aux ailes vitrées, modélisée sous Blender pour la map.</p>
+      <p lang="en">The Les Marceaux neighbourhood sign with its glass-winged butterfly, modelled in Blender for the map.</p>
+    </article>
+    <article class="card">
+      <img class="shot" src="assets/img/idf-totems.jpg" alt="Gas station price totems: TotalEnergies, Avia, Esso, Super U" loading="lazy">
+      <h3><span lang="fr">Totems de stations-service</span><span lang="en">Gas station price totems</span> <span class="yr">2026</span></h3>
+      <p lang="fr">Toute une série de totems de prix (TotalEnergies, Avia, Esso, Super U…) modélisés et texturés sous Blender pour les stations de la map.</p>
+      <p lang="en">A whole set of price totems (TotalEnergies, Avia, Esso, Super U…) modelled and textured in Blender for the map's gas stations.</p>
+    </article>
+    <article class="card">
+      <img class="shot" src="assets/img/idf-colonne.jpg" alt="Colonne de Juillet 3D render" loading="lazy">
+      <h3><span lang="fr">Colonne de Juillet</span><span lang="en">July Column</span> <span class="yr">2026</span></h3>
+      <p lang="fr">Monument de la place de la Bastille, modélisé et texturé sous Blender pour la map.</p>
+      <p lang="en">Place de la Bastille monument, modelled and textured in Blender for the map.</p>
+    </article>
+    <article class="card">
+      <img class="shot" src="assets/img/idf-arc.jpg" alt="Arc de Triomphe 3D render" loading="lazy">
+      <h3>Arc de Triomphe <span class="yr">2026</span></h3>
+      <p lang="fr">Préparé sous Blender puis converti au format du jeu avec les SCS Conversion Tools.</p>
+      <p lang="en">Prepared in Blender, then converted to the game format with SCS Conversion Tools.</p>
+    </article>
+  </div>
+  <div class="rows">
+    <div>
+      <b>IdfMetry <span class="yr">2026</span></b>
+      <p lang="fr">Plugin natif ETS2/ATS qui affiche une page web en overlay dans le jeu : Chromium Embedded Framework, puis une v2 avec Dear ImGui.</p>
+      <p lang="en">Native ETS2/ATS plugin that draws a web page as an in-game overlay: Chromium Embedded Framework, then a v2 with Dear ImGui.</p>
+      <div class="tags"><span class="tag">C++</span><span class="tag">CEF</span><span class="tag">Dear ImGui</span></div>
+    </div>
+    <div>
+      <b><span lang="fr">Télémétrie temps réel</span><span lang="en">Real-time telemetry</span> <span class="yr">2026</span></b>
+      <p lang="fr">Position et orientation du camion en direct : plugin DLL → UDP → bridge Node.js → WebSocket → page web.</p>
+      <p lang="en">Live truck position and heading: DLL plugin → UDP → Node.js bridge → WebSocket → web page.</p>
+      <div class="tags"><span class="tag">C++</span><span class="tag">Node.js</span><span class="tag">WebSocket</span></div>
+    </div>
+    <div>
+      <b>IdfMP <span class="yr">2026</span></b>
+      <p><span class="st wip">Prototype</span> <span lang="fr">Multijoueur maison : serveur et protocole binaire en Rust, launcher et DLL de télémétrie.</span><span lang="en">Home-made multiplayer: Rust server and binary protocol, launcher and telemetry DLL.</span></p>
+      <div class="tags"><span class="tag">Rust</span><span class="tag">C++</span><span class="tag"><span lang="fr">Réseau</span><span lang="en">Networking</span></span></div>
+    </div>
+  </div>
+
+  <h4><span lang="fr">Panel IDF et infrastructure serveur</span><span lang="en">IDF panel and server infrastructure</span></h4>
+  <article class="card">
+    <p lang="fr">Tout le back-office de la map tourne sur un serveur Linux que j'ai monté de A à Z : un <b>panel web PHP</b> authentifié qui pilote la publication de la map, le serveur dédié ETS2, les services Node.js et le monitoring.</p>
+    <p lang="en">The map's whole back office runs on a Linux server I built from scratch: an authenticated <b>PHP web panel</b> that drives map publishing, the dedicated ETS2 server, the Node.js services and monitoring.</p>
+    <div class="panel" style="margin-top:4px">
+      <div><b lang="fr">Publication de la map</b><b lang="en">Map publishing</b><p lang="fr">Upload de la map et du profil, liste des DLC requis, endpoints publics lus par le launcher.</p><p lang="en">Map and profile upload, required DLC list, public endpoints read by the launcher.</p></div>
+      <div><b lang="fr">Serveur dédié ETS2 sur ARM64</b><b lang="en">ETS2 dedicated server on ARM64</b><p lang="fr">Tourne via FEX-Emu sous systemd : start / stop, console en direct, mise à jour SteamCMD, éditeur de <code>server_config.sii</code>, upload des server packages, relance auto après crash.</p><p lang="en">Runs through FEX-Emu under systemd: start / stop, live console, SteamCMD updates, <code>server_config.sii</code> editor, server package upload, auto-restart after crashes.</p></div>
+      <div><b lang="fr">Gestionnaire de fichiers</b><b lang="en">File manager</b><p lang="fr">Arborescence, éditeur de code, actions en lot, sauvegarde auto de chaque fichier modifié et restauration en un clic.</p><p lang="en">Tree view, code editor, bulk actions, automatic backup of every edited file and one-click restore.</p></div>
+      <div><b lang="fr">Bot Discord et WebSocket</b><b lang="en">Discord bot and WebSocket</b><p lang="fr">Deux services Node.js pilotés depuis le panel : logs, fichiers, npm install, start / stop.</p><p lang="en">Two Node.js services driven from the panel: logs, files, npm install, start / stop.</p></div>
+      <div><b lang="fr">Monitoring et watchdog</b><b lang="en">Monitoring and watchdog</b><p lang="fr">Statistiques publiques du serveur (joueurs, état), watchdog qui libère les ports si le serveur se fige.</p><p lang="en">Public server stats (players, status), watchdog that frees the ports when the server hangs.</p></div>
+      <div><b lang="fr">Portail de partage</b><b lang="en">Sharing portal</b><p lang="fr">Dossiers partagés par code, quotas, expiration</p><p lang="en">Code-protected shared folders, quotas, expiry</p></div>
+    </div>
+    <div class="tags" style="margin-top:8px"><span class="tag">PHP</span><span class="tag">Node.js</span><span class="tag">systemd</span><span class="tag">Apache / Nginx</span><span class="tag">FEX-Emu</span><span class="tag">Bash</span><span class="tag">Linux ARM64</span></div>
+  </article>
+
+</div></section>
+
+<!-- ============ ALL PROJECTS ============ -->
+<section id="projets"><div class="wrap">
+  <h2><span lang="fr">Tous les projets</span><span lang="en">All projects</span></h2>
+  <p class="sub" lang="fr">Apps, outils, modding, hardware, bots : le reste de l'atelier.</p>
+  <p class="sub" lang="en">Apps, tools, modding, hardware, bots: the rest of the workshop.</p>
+  <div class="filters" role="group" aria-label="Filtres / Filters">
+    <button class="on" data-f="all"><span lang="fr">Tous</span><span lang="en">All</span><small></small></button>
+    <button data-f="rust">Rust / C++<small></small></button>
+    <button data-f="web">Web / Mobile<small></small></button>
+    <button data-f="3d">3D / Modding<small></small></button>
+  </div>
+  <div class="grid" id="cards">
+
+    <article class="card" data-c="3d"><h3><span lang="fr">Citroën Ami jouable dans ETS2</span><span lang="en">Drivable Citroën Ami in ETS2</span></h3><div class="meta"><span class="st wip"><span lang="fr">En cours</span><span lang="en">In progress</span></span><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Conversion complète d'une voiture 3D en véhicule conduisible : locators roues et collisions, tous les fichiers def, packaging .scs. Pipeline versionné et débogage via game.log.</p><p lang="en">Full conversion of a 3D car into a drivable vehicle: wheel and collision locators, every def file, .scs packaging. Versioned pipeline and game.log debugging.</p><div class="tags"><span class="tag">Blender</span><span class="tag">Python</span><span class="tag">SCS Tools</span><span class="tag">SII</span></div></article>
+
+    <article class="card" data-c=""><h3><span lang="fr">Compteur Renault Kangoo X76 pour sim rig</span><span lang="en">Renault Kangoo X76 cluster for my sim rig</span></h3><div class="meta"><span class="st wip"><span lang="fr">En cours</span><span lang="en">In progress</span></span><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Un vrai combiné d'instruments de Kangoo / Clio piloté depuis le PC : vitesse par Arduino (impulsions 12 V via transistor), puis messages CAN bus analysés avec SavvyCAN et CANgaroo. Brochage documenté, plan sans soudure.</p><p lang="en">A real Kangoo / Clio instrument cluster driven from the PC: speed via Arduino (12 V pulses through a transistor), then CAN bus messages decoded with SavvyCAN and CANgaroo. Documented pinout, no-solder plan.</p><div class="tags"><span class="tag">Arduino</span><span class="tag">CAN bus</span><span class="tag">Python</span><span class="tag"><span lang="fr">Électronique</span><span lang="en">Electronics</span></span></div></article>
+
+    <article class="card" data-c=""><h3><img class="logo-w" src="assets/icons/starlink.svg" alt="">Starlink Widget</h3><div class="meta"><span class="st on">Public</span><span class="yr">2026</span></div><p lang="fr">Widget Windows toujours au premier plan qui lit l'antenne Starlink en gRPC local : débits, latence, perte, obstruction déduite par hystérésis, alertes. Mode click-through, cartes déplaçables, démarrage au logon.</p><p lang="en">Always-on-top Windows widget reading the Starlink dish over local gRPC: throughput, latency, packet loss, obstruction inferred with hysteresis, alerts. Click-through mode, movable cards, start at logon.</p><div class="tags"><span class="tag">Python</span><span class="tag">PyQt6</span><span class="tag">gRPC</span></div><div class="links"><a href="https://github.com/Felzow47/StarlinkStats">GitHub ↗</a></div></article>
+
+    <article class="card" data-c="rust 3d"><h3>Carconvertor</h3><div class="meta"><span class="st wip">Prototype</span><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Analyseur sans dépendance externe : lit un dossier de modèle de voiture exporté, valide les blocs et les textures DDS, puis produit un mod utilisable en jeu.</p><p lang="en">Dependency-free analyser: reads an exported car model folder, validates its blocks and DDS textures, then produces a mod that works in game.</p><div class="tags"><span class="tag">Rust</span><span class="tag"><span lang="fr">Formats binaires</span><span lang="en">Binary formats</span></span><span class="tag">PowerShell</span></div></article>
+
+    <article class="card" data-c="web"><h3>Campaign Mailer</h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Envoi de campagnes HTML via Amazon SES (SMTP ou API) : dashboard web, templates FR / EN, suivi des ouvertures et clics, désabonnement.</p><p lang="en">HTML campaign sender over Amazon SES (SMTP or API): web dashboard, FR / EN templates, open and click tracking, unsubscribe.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">AWS SES</span><span class="tag">HTML email</span></div></article>
+
+    <article class="card" data-c="web"><h3>ADA IA</h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2025</span></div><p lang="fr">Génère des répliques dans le style d'ADA, l'IA de Satisfactory, avec un LLM local Ollama. Chat en console et interface web.</p><p lang="en">Generates lines in the style of ADA, Satisfactory's AI, with a local Ollama LLM. Console chat and web UI.</p><div class="tags"><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">Flask</span></div></article>
+
+    <article class="card" data-c="3d"><h3><span lang="fr">Correctifs de mods ETS2</span><span lang="en">ETS2 mod fixes</span></h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Réparation de mods de bus (Mercedes Conecto et ses skins) pour les versions récentes du jeu.</p><p lang="en">Fixing bus mods (Mercedes Conecto and its skins) for recent game versions.</p><div class="tags"><span class="tag">ETS2</span><span class="tag">SII</span><span class="tag">Textures</span></div></article>
+
+    <article class="card" data-c=""><h3>AFK Watch</h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Détecte l'AFK dans les jeux Steam (clavier ZQSD / WASD, souris), prévient puis ferme le jeu après le délai configuré. Lancé au démarrage via un kit d'installation PowerShell.</p><p lang="en">Detects AFK in Steam games (ZQSD / WASD keys, mouse), warns, then closes the game after the set delay. Starts at boot via a PowerShell install kit.</p><div class="tags"><span class="tag">PowerShell</span><span class="tag">Windows</span></div></article>
+
+    <article class="card" data-c=""><h3>RustDesk Pack</h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2026</span></div><p lang="fr">Installeur RustDesk préconfiguré en un clic pour dépanner la famille et les amis à distance.</p><p lang="en">One-click preconfigured RustDesk installer to help family and friends remotely.</p><div class="tags"><span class="tag">Batch</span><span class="tag"><span lang="fr">Installeur</span><span lang="en">Installer</span></span></div></article>
+
+    <article class="card" data-c=""><h3>YouTube Music Downloader</h3><div class="meta"><span class="st on">Public</span><span class="yr">2025</span></div><p lang="fr">Scripts multithread pour récupérer rapidement des playlists YouTube Music.</p><p lang="en">Multithreaded scripts to quickly grab YouTube Music playlists.</p><div class="tags"><span class="tag">Python</span><span class="tag">Multithreading</span></div><div class="links"><a href="https://github.com/Felzow47/youtube-music-downloader">GitHub ↗</a></div></article>
+
+    <article class="card" data-c=""><h3>Forza Picture Downloader</h3><div class="meta"><span class="st on">Public</span><span class="yr">2025</span></div><p lang="fr">Télécharge en masse ses photos depuis Forza.</p><p lang="en">Bulk-downloads your Forza photos.</p><div class="tags"><span class="tag">Python</span></div><div class="links"><a href="https://github.com/Felzow47/Foza-Picture-Downloader">GitHub ↗</a></div></article>
+
+    <article class="card" data-c=""><h3>DIUFF</h3><div class="meta"><span class="st on">Public</span><span class="yr">2024</span></div><p lang="fr">Bot Discord : commande !image qui envoie des captures piochées dans un dossier, avec commandes personnalisées.</p><p lang="en">Discord bot: an !image command that posts screenshots from a folder, plus custom commands.</p><div class="tags"><span class="tag">Python</span><span class="tag">discord.py</span></div><div class="links"><a href="https://github.com/Felzow47/DIUFF">GitHub ↗</a></div></article>
+
+    <article class="card" data-c="rust 3d"><h3><span lang="fr">Modding Satisfactory</span><span lang="en">Satisfactory modding</span></h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2025</span></div><p lang="fr">Projet de départ de mod sous l'Unreal Engine fourni par Coffee Stain.</p><p lang="en">Mod starter project on Coffee Stain's Unreal Engine build.</p><div class="tags"><span class="tag">Unreal Engine</span><span class="tag">C++</span></div></article>
+
+    <article class="card" data-c=""><h3><span lang="fr">Serveurs de jeu</span><span lang="en">Game servers</span></h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2022 - 2026</span></div><p lang="fr">Hébergement de serveurs Minecraft (créatif et moddés) et BeamNG multijoueur, en plus du serveur de convoi ETS2.</p><p lang="en">Hosting Minecraft (creative and modded) and BeamNG multiplayer servers, on top of the ETS2 convoy server.</p><div class="tags"><span class="tag">Linux</span><span class="tag"><span lang="fr">Hébergement</span><span lang="en">Hosting</span></span></div></article>
+
+    <article class="card" data-c="3d"><h3><span lang="fr">Mods Farming Simulator 19</span><span lang="en">Farming Simulator 19 mods</span></h3><div class="meta"><span class="st"><span lang="fr">Privé</span><span lang="en">Private</span></span><span class="yr">2022 - 2023</span></div><p lang="fr">Une vingtaine de mods : véhicules (Peugeot Expert, Renault 4L, Fiat Ducato, Jeep, Nissan…), drapeaux de marques et un magasin Peugeot.</p><p lang="en">About twenty mods: vehicles (Peugeot Expert, Renault 4L, Fiat Ducato, Jeep, Nissan…), brand flags and a Peugeot dealership.</p><div class="tags"><span class="tag">Giants Editor</span><span class="tag">XML</span><span class="tag">3D</span></div></article>
+
+    <article class="card" data-c=""><h3>RepairWindaube</h3><div class="meta"><span class="st on">Public</span><span class="yr">2023</span></div><p lang="fr">Automatise SFC et DISM chaque mois via le planificateur de tâches.</p><p lang="en">Runs SFC and DISM monthly through Task Scheduler.</p><div class="tags"><span class="tag">Batch</span></div><div class="links"><a href="https://github.com/Felzow47/RepairWindaube">GitHub ↗</a></div></article>
+  </div>
+  <div class="more" id="more">
+    <button class="btn"><span lang="fr">Afficher tous les projets</span><span lang="en">Show all projects</span>&nbsp;<span class="count-all mono"></span></button>
+    <a href="https://github.com/Felzow47?tab=repositories"><span lang="fr">Les 44 dépôts sur GitHub ↗</span><span lang="en">All 44 repos on GitHub ↗</span></a>
+  </div>
+</div></section>
+
+<!-- ============ STACK ============ -->
+<section id="stack"><div class="wrap">
+  <h2>Stack</h2>
+  <p class="sub" lang="fr">Ce que j'utilise, du back-end au fer à souder.</p>
+  <p class="sub" lang="en">What I use, from back-end to soldering iron.</p>
+  <div class="stack">
+    <figure><img src="assets/icons/nodejs-dark.svg" alt="Node.js" title="Node.js"></figure>
+    <figure><img src="assets/icons/nextjs-dark.svg" alt="Next.js" title="Next.js"></figure>
+    <figure><img src="assets/icons/ts-dark.svg" alt="TypeScript" title="TypeScript"></figure>
+    <figure><img src="assets/icons/tailwind-dark.svg" alt="Tailwind" title="Tailwind"></figure>
+    <figure><img src="assets/icons/postgres-dark.svg" alt="PostgreSQL" title="PostgreSQL"></figure>
+    <figure><img src="assets/icons/prisma-dark.svg" alt="Prisma" title="Prisma"></figure>
+    <figure><img src="assets/icons/py-dark.svg" alt="Python" title="Python"></figure>
+    <figure><img src="assets/icons/php-dark.svg" alt="PHP" title="PHP"></figure>
+    <figure><img src="assets/icons/kotlin-dark.svg" alt="Kotlin" title="Kotlin"></figure>
+    <figure><img src="assets/icons/electron-dark.svg" alt="Electron" title="Electron"></figure>
+    <figure><img src="assets/icons/docker-dark.svg" alt="Docker" title="Docker"></figure>
+    <figure><img src="assets/icons/nginx-dark.svg" alt="Nginx" title="Nginx"></figure>
+    <figure><img src="assets/icons/powershell-dark.svg" alt="PowerShell" title="PowerShell"></figure>
+    <figure><img src="assets/icons/aws-dark.svg" alt="AWS" title="AWS"></figure>
+    <figure><img src="assets/icons/cloudflare-dark.svg" alt="Cloudflare" title="Cloudflare"></figure>
+    <figure><img src="assets/icons/oracle-dark.svg" alt="Oracle Cloud" title="Oracle Cloud"></figure>
+    <figure><img src="assets/icons/blender-dark.svg" alt="Blender" title="Blender"></figure>
+    <figure><img src="assets/icons/linux-dark.svg" alt="Linux" title="Linux"></figure>
+    <figure><img src="assets/icons/android-dark.svg" alt="Android" title="Android"></figure>
+    <figure><img src="assets/icons/gimp-dark.svg" alt="GIMP" title="GIMP"></figure>
+    <figure><img src="assets/icons/inkscape-dark.svg" alt="Inkscape" title="Inkscape"></figure>
+    <figure><img src="assets/icons/rust-dark.svg" alt="Rust" title="Rust"></figure>
+    <figure><img src="assets/icons/cpp-dark.svg" alt="C++" title="C++"></figure>
+    <figure><img src="assets/icons/arduino-dark.svg" alt="Arduino" title="Arduino"></figure>
+    <figure><img src="assets/icons/githubactions-dark.svg" alt="GitHub Actions" title="GitHub Actions"></figure>
+    <figure><img src="assets/icons/wgpu-dark.svg" alt="wgpu" title="wgpu"></figure>
+    <figure><img src="assets/icons/egui-dark.svg" alt="egui" title="egui"></figure>
+    <figure><img src="assets/icons/cef-dark.svg" alt="CEF (Chromium Embedded Framework)" title="CEF (Chromium Embedded Framework)"></figure>
+    <figure><img src="assets/icons/imgui-dark.svg" alt="Dear ImGui" title="Dear ImGui"></figure>
+    <figure><img src="assets/icons/canbus-dark.svg" alt="CAN bus" title="CAN bus"></figure>
+    <figure><img src="assets/icons/prism3d-dark.svg" alt="SCS / ETS2 modding" title="SCS / ETS2 modding"></figure>
+    <figure><img src="assets/icons/ollama-dark.svg" alt="Ollama" title="Ollama"></figure>
+    <figure><img src="assets/icons/lmstudio-dark.svg" alt="LM Studio" title="LM Studio"></figure>
+    <figure><img src="assets/icons/systemd-dark.svg" alt="systemd" title="systemd"></figure>
+    <figure><img src="assets/icons/apache-dark.svg" alt="Apache" title="Apache"></figure>
+  </div>
+</div></section>
+
+<!-- ============ 3D ============ -->
+<section id="3d"><div class="wrap">
+  <h2>3D &amp; Blender</h2>
+  <p class="sub" lang="fr">Rendus perso, objets du quotidien, simulations, décors et monuments. Clique sur une image pour l'agrandir.</p>
+  <p class="sub" lang="en">Personal renders, everyday objects, simulations, scenes and monuments. Click an image to enlarge it.</p>
+  <div class="gallery">
+    <figure><img src="assets/img/blender-gamingroom.jpg" alt="Gaming room" loading="lazy"><figcaption><span lang="fr">Gaming room, rendu final</span><span lang="en">Gaming room, final render</span></figcaption></figure>
+    <figure><img src="assets/img/blender-salon.jpg" alt="Living room" loading="lazy"><figcaption><span lang="fr">Salon complet</span><span lang="en">Full living room</span></figcaption></figure>
+    <figure><video src="assets/video/salon-nanoleaf.mp4" poster="assets/img/blender-salon-tv.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Living room animation with Nanoleaf panels"></video><figcaption><span lang="fr">Salon complet. </span><span lang="en">Full living room</span></figcaption></figure>
+    <figure><img src="assets/img/blender-208-gris.jpg" alt="Peugeot 208 grey" loading="lazy"><figcaption><span lang="fr">Peugeot 208, gris</span><span lang="en">Peugeot 208, grey</span></figcaption></figure>
+    <figure><img src="assets/img/blender-208-interieur.jpg" alt="Peugeot 208 interior" loading="lazy"><figcaption><span lang="fr">Peugeot 208, intérieur</span><span lang="en">Peugeot 208, interior</span></figcaption></figure>
+    <figure><video src="assets/video/eau.mp4" poster="assets/img/blender-eau.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Water simulation"></video><figcaption><span lang="fr">Simulation d'eau</span><span lang="en">Water simulation</span></figcaption></figure>
+    <figure><img src="assets/img/idf-totems.jpg" alt="Gas station totems" loading="lazy"><figcaption><span lang="fr">Totems de stations-service (IDF Map)</span><span lang="en">Gas station totems (IDF Map)</span></figcaption></figure>
+    <figure><img src="assets/img/idf-papillon.jpg" alt="Les Marceaux butterfly" loading="lazy"><figcaption><span lang="fr">Papillon des Marceaux (IDF Map)</span><span lang="en">Les Marceaux butterfly (IDF Map)</span></figcaption></figure>
+    <figure><img src="assets/img/idf-colonne.jpg" alt="Colonne de Juillet" loading="lazy"><figcaption><span lang="fr">Colonne de Juillet (IDF Map)</span><span lang="en">July Column (IDF Map)</span></figcaption></figure>
+    <figure><img src="assets/img/idf-arc.jpg" alt="Arc de Triomphe" loading="lazy"><figcaption>Arc de Triomphe (IDF Map)</figcaption></figure>
+    <figure><img src="assets/img/blender-iso-room.jpg" alt="Isometric room" loading="lazy"><figcaption><span lang="fr">Setup en vue isométrique</span><span lang="en">Isometric setup</span></figcaption></figure>
+    <figure><img src="assets/img/blender-pc.jpg" alt="PC case" loading="lazy"><figcaption><span lang="fr">Boîtier PC</span><span lang="en">PC case</span></figcaption></figure>
+    <figure><img src="assets/img/blender-moto.jpg" alt="Motorbike" loading="lazy"><figcaption><span lang="fr">Moto YCF, détail</span><span lang="en">YCF motorbike, detail</span></figcaption></figure>
+    <figure><img src="assets/img/blender-gameboy.jpg" alt="Handheld console" loading="lazy"><figcaption><span lang="fr">Console portable rétro</span><span lang="en">Retro handheld</span></figcaption></figure>
+    <figure><img src="assets/img/blender-nes.jpg" alt="Retro controller" loading="lazy"><figcaption><span lang="fr">Manette rétro</span><span lang="en">Retro controller</span></figcaption></figure>
+    <figure><img src="assets/img/blender-physics.jpg" alt="Physics simulation" loading="lazy"><figcaption><span lang="fr">Simulation physique</span><span lang="en">Physics simulation</span></figcaption></figure>
+    <figure><img src="assets/img/blender-table.jpg" alt="Table" loading="lazy"><figcaption><span lang="fr">Mobilier et matériaux</span><span lang="en">Furniture and materials</span></figcaption></figure>
+    <figure><img src="assets/img/idf-peage-disney.jpg" alt="Disneyland Paris parking toll" loading="lazy"><figcaption><span lang="fr">Péage du parking de Disneyland Paris (IDF Map)</span><span lang="en">Disneyland Paris parking toll (IDF Map)</span></figcaption></figure>
+  </div>
+</div></section>
+
+<!-- ============ JOURNEY ============ -->
+<section id="parcours"><div class="wrap">
+  <h2><span lang="fr">Parcours</span><span lang="en">Journey</span></h2>
+  <p class="sub" lang="fr">Autodidacte depuis une dizaine d'années, je touche à absolument tout, même au-delà de la programmation, jusqu'à ce que tout tienne ensemble : apps web, logiciels natifs en Rust, modding Euro Truck Simulator 2, 3D sous Blender, électronique automobile, serveurs et bots. D'un fichier .bat à un moteur de jeu en Rust.</p>
+  <p class="sub" lang="en">Self-taught for about a decade, I touch absolutely everything, even beyond programming, until it all holds together: web apps, native Rust software, Euro Truck Simulator 2 modding, Blender 3D, car electronics, servers and bots. From a .bat file to a game engine in Rust.</p>
+  <div class="timeline">
+    <div><b lang="fr">Les débuts</b><b lang="en">Early days</b><p lang="fr">Scripts Batch de réparation Windows, apprentissage de Java et Python, premiers bots Discord et plugins BetterDiscord.</p><p lang="en">Windows repair Batch scripts, learning Java and Python, first Discord bots and BetterDiscord plugins.</p></div>
+    <div><b lang="fr">2019 - 2024 · GitHub et premiers projets</b><b lang="en">2019 - 2024 · GitHub and first projects</b><p lang="fr">Sites perso en HTML / CSS, contributions à des cheat sheets Linux, Hackintosh sur Latitude 7390, outils vidéo pour Premiere Pro et DaVinci Resolve.</p><p lang="en">Personal HTML / CSS sites, Linux cheat sheet contributions, a Latitude 7390 Hackintosh, video tools for Premiere Pro and DaVinci Resolve.</p></div>
+    <div><b lang="fr">2022 · Île-de-France Map</b><b lang="en">2022 · Île-de-France Map</b><p lang="fr">Entrée dans l'équipe : modèles 3D, serveur de convoi, puis l'installateur, le panel et la télémétrie.</p><p lang="en">Joined the team: 3D models, the convoy server, then the installer, the panel and telemetry.</p></div>
+    <div><b lang="fr">2022 - 2023 · 3D et modding</b><b lang="en">2022 - 2023 · 3D and modding</b><p lang="fr">Rendus Blender (Peugeot 208, salon complet, simulation d'eau), mods Farming Simulator 19, serveurs Minecraft et BeamNG.</p><p lang="en">Blender renders (Peugeot 208, a full living room, water simulation), Farming Simulator 19 mods, Minecraft and BeamNG servers.</p></div>
+    <div><b lang="fr">2025 · Premiers produits</b><b lang="en">2025 · First products</b><p lang="fr">Outils Python publiés, ADA IA avec un LLM local, et les premières stats YouTube Music qui deviendront Yibify.</p><p lang="en">Published Python tools, ADA IA on a local LLM, and the first YouTube Music stats that would become Yibify.</p></div>
+    <div><b lang="fr">2026 · Rust, hardware et mise en prod</b><b lang="en">2026 · Rust, hardware and production</b><p lang="fr">Yibify en ligne, Starlink Widget, Campaign Mailer, ModelCraft, MailCraft, OpenTruck, Discord VR Overlay, le compteur Kangoo en CAN bus et la Citroën Ami dans ETS2.</p><p lang="en">Yibify goes live, Starlink Widget, Campaign Mailer, ModelCraft, MailCraft, OpenTruck, Discord VR Overlay, the Kangoo CAN bus cluster and the Citroën Ami in ETS2.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <p class="co">Felzow47 Labs LLC</p>
+      <p lang="fr">Studio logiciel et 3D français fondé par Felzow47 : applications mobiles et web, logiciels natifs, création 3D.</p>
+      <p lang="en">French software and 3D studio founded by Felzow47: mobile and web apps, native software, 3D work.</p>
+    </div>
+    <div>
+      <h5><span lang="fr">Adresse enregistrée</span><span lang="en">Registered address</span></h5>
+      <address>1209 Mountain Road Pl NE, Ste N<br>Albuquerque, NM 87110<br>USA</address>
+    </div>
+    <div>
+      <h5><span lang="fr">Téléphone professionnel</span><span lang="en">Business phone</span></h5>
+      <p><a href="tel:+15054238590">+1 (505) 423-8590</a></p>
+      <h5 style="margin-top:20px">Email</h5>
+      <p><a href="mailto:contact@felzow47labs.com">contact@felzow47labs.com</a></p>
+      <h5 style="margin-top:20px"><span lang="fr">Légal</span><span lang="en">Legal</span></h5>
+      <ul>
+        <li><a href="privacy.html"><span lang="fr">Politique de confidentialité</span><span lang="en">Privacy Policy</span></a></li>
+        <li><a href="legal.html"><span lang="fr">Contact et mentions légales</span><span lang="en">Contact and Legal Notice</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h5><span lang="fr">Liens</span><span lang="en">Links</span></h5>
+      <ul>
+        <li><a href="https://github.com/Felzow47">GitHub</a></li>
+        <li><a href="https://www.instagram.com/felzow47/">Instagram</a></li>
+        <li><a href="https://yibify.app">Yibify</a></li>
+        <li><a href="https://idf-map.fr">IDF Map</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbot"><span>© 2026 Felzow47 Labs LLC</span><img src="assets/icons/girouetteV2.gif" alt=""></div>
+</div></footer>
+
+<dialog id="lb"><img alt=""><video controls loop playsinline hidden></video></dialog>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
