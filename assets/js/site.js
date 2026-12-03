@@ -31,7 +31,8 @@ if (cards.length) {
 }
 
 // Images whose file fails to load drop their frame instead of leaving an empty box
-document.querySelectorAll('img').forEach(i => {
+// [src] skips the lightbox <img>, which is empty until clicked
+document.querySelectorAll('img[src]').forEach(i => {
   const drop = () => (i.closest('.gallery figure') || i).remove();
   if (i.complete && !i.naturalWidth) drop(); else i.addEventListener('error', drop);
 });
